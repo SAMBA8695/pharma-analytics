@@ -1,0 +1,10 @@
+fastapi>=0.110.0
+uvicorn[standard]>=0.29.0
+torch>=2.1.0,<2.3.0
+sentence-transformers>=2.6.0
+qdrant-client>=1.9.0
+openai>=1.12.0
+llama-index-core~=0.12.0
+llama-index-embeddings-huggingface
+llama-index-llms-ollama
+llama-index-vector-stores-qdrant
